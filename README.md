@@ -25,9 +25,7 @@ This script allows you to create, dump, and restore Google Forms quizzes from pl
 2. Download your OAuth 2.0 client secrets file and save it as `client_secrets.json` in the script directory.
 3. Install dependencies:
 ```
-
 pip install google-auth-oauthlib google-api-python-client
-
 ````
 
 ## Usage
